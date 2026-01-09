@@ -1,0 +1,3 @@
+C:/Users/Tarik/STM32CubeIDE/workspace_2.0.0/FaultDetectionAgent/Debug/CMakeFiles/FaultDetectionAgent.dir
+C:/Users/Tarik/STM32CubeIDE/workspace_2.0.0/FaultDetectionAgent/Debug/CMakeFiles/edit_cache.dir
+C:/Users/Tarik/STM32CubeIDE/workspace_2.0.0/FaultDetectionAgent/Debug/CMakeFiles/rebuild_cache.dir
